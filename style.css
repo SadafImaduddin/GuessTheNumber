@@ -2,7 +2,8 @@ body{
     background-image: url('https://images.unsplash.com/photo-1621274168820-5cce51ce7f35?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDJ8fHxlbnwwfHx8fHw%3D&auto=format&fit=crop&q=60&w=600');
     background-repeat: no-repeat;
     background-size: cover;
-    /* background-position: center; */
+    background-position: center;
+    background-attachment: fixed;
 }
 
 .header{
@@ -62,6 +63,18 @@ p{
 @media(max-width: 830px){
     h1{
         font-size: 40px;
+    }
+    .guess{
+       width: 120px;
+        font-size: 10px;
+    }
+    .btn{
+        width: 140px;
+        font-size: 10px;
+
+    }
+    p{
+        font-size: 12px;
     }
 }
 
